@@ -1,6 +1,6 @@
 # SKG Lead Scoring — Rule-Based Scoring with an AI-Written Briefing
 
-**Live demo:** https://skg-lead-scoring-beast3713s-projects.vercel.app
+**Live demo:** https://skg-lead-scoring.vercel.app
 
 Built by Shubh Bansal for the SKG Real Estate Developers LLP AI Product Development Internship assignment (chosen use case: **AI Lead Scoring / Lead Qualification System**).
 
