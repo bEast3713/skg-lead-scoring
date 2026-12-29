@@ -1,5 +1,7 @@
 # SKG Lead Scoring — Rule-Based Scoring with an AI-Written Briefing
 
+**Live demo:** https://skg-lead-scoring-beast3713s-projects.vercel.app
+
 Built by Shubh Bansal for the SKG Real Estate Developers LLP AI Product Development Internship assignment (chosen use case: **AI Lead Scoring / Lead Qualification System**).
 
 ## The problem
@@ -28,7 +30,7 @@ Dashboard ranks 6 fictional Jaipur demo leads (clearly fictional sequential phon
 - **Roadmap:** calibrate/learn weights from closed-deal outcomes, auto-enrich from chat/WhatsApp, trigger WhatsApp follow-ups for Warm leads.
 
 ## Tech stack
-Next.js 15 · React 19 · Tailwind CSS · Node test runner. Honestly split: the **UI is TypeScript** (`.tsx` components) while the **scoring/briefing core is plain JavaScript** (`lib/scoring.mjs`, `lib/explain.mjs`, `lib/briefing-label.mjs`) — deliberate, so the core is framework-free, unit-testable with `node:test` without a TS toolchain, and movable into a CRM/API unchanged; the trade-off is `@ts-ignore` on the core imports in the UI rather than shared types.
+Next.js 16 · React 19 · Tailwind CSS · Node test runner. Honestly split: the **UI is TypeScript** (`.tsx` components) while the **scoring/briefing core is plain JavaScript** (`lib/scoring.mjs`, `lib/explain.mjs`, `lib/briefing-label.mjs`) — deliberate, so the core is framework-free, unit-testable with `node:test` without a TS toolchain, and movable into a CRM/API unchanged; the trade-off is `@ts-ignore` on the core imports in the UI rather than shared types.
 
 ## How it helps generate more sales
 If the working assumption holds: reps contact Hot leads first while intent is highest, Warm leads get structured follow-up on their preferred channel instead of being forgotten, and Cold/unreachable leads stop consuming call time — more site visits from the same enquiry volume, with zero extra ad spend. (No conversion metrics are claimed — this is a prototype on demo data; impact would be measured on real leads against the current process.)
